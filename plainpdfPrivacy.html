@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PlainPDF — Privacy Policy</title>
+<meta name="description" content="PlainPDF is an offline PDF editor for iPhone, iPad, and Mac that collects nothing and processes every document strictly on your device.">
+<style>
+  :root{
+    --bg:#F7F5F0; --panel:#FFFFFF; --ink:#2B2D27; --muted:#6D7066; --line:rgba(43,45,39,.12);
+    --wine:#8B3A42; --sage:#5B6B4F;
+    --font:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+    --serif:Georgia,"Times New Roman",serif;
+    --mono:"SF Mono",ui-monospace,Menlo,monospace;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{ --bg:#20231F; --panel:#282C26; --ink:#ECEAE2; --muted:#9FA296;
+      --line:rgba(236,234,226,.12); --wine:#D47A82; --sage:#9FB48E; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;font-family:var(--font);color:var(--ink);line-height:1.72;
+    background:
+      radial-gradient(70% 50% at 88% -8%, rgba(139,58,66,.08), transparent 60%),
+      radial-gradient(60% 45% at 0% 108%, rgba(91,107,79,.09), transparent 60%),
+      var(--bg);
+    padding:clamp(28px,6vw,72px) 20px 80px}
+  .wrap{max-width:720px;margin:0 auto}
+  .brand{display:flex;align-items:center;gap:14px}
+  .logo{width:52px;height:52px;flex:none;border-radius:13px;box-shadow:0 6px 18px rgba(0,0,0,.08)}
+  h1{font-size:clamp(26px,5vw,36px);font-weight:700;letter-spacing:-.02em;margin:0}
+  .tag{color:var(--muted);font-size:15px;margin:2px 0 0}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:18px;
+    padding:clamp(22px,4vw,40px);margin-top:28px}
+  .updated{font-family:var(--mono);font-size:12px;letter-spacing:.04em;color:var(--muted);
+    text-transform:uppercase;margin:0 0 6px}
+  .lead{font-size:17px;margin:0 0 8px}
+  .big{font-weight:700;color:var(--wine)}
+  h2{font-size:16px;font-weight:600;letter-spacing:.02em;margin:30px 0 6px;
+    padding-top:22px;border-top:1px solid var(--line)}
+  h2:first-of-type{border-top:none;padding-top:8px;margin-top:18px}
+  p{margin:8px 0}
+  a{color:var(--wine);text-decoration:none;border-bottom:1px solid transparent}
+  a:hover{border-bottom-color:currentColor}
+  .links{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+  .links a{font-size:13.5px;font-weight:600;padding:8px 15px;border-radius:999px;
+    border:1px solid var(--line);color:var(--muted)}
+  .links a:hover{border-color:var(--wine);color:var(--wine)}
+  footer{margin-top:34px;color:var(--muted);font-size:13px;text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand">
+    <svg class="logo" viewBox="0 0 120 120" role="img" aria-label="PlainPDF">
+      <rect width="120" height="120" rx="26" fill="#2B2D27"/>
+      <path d="M34 26h36l16 16v52a6 6 0 0 1-6 6H34a6 6 0 0 1-6-6V32a6 6 0 0 1 6-6z" fill="#F7F5F0"/>
+      <path d="M70 26v14a2 2 0 0 0 2 2h14z" fill="#D9D6CC"/>
+      <rect x="40" y="50" width="34" height="4.5" rx="2.25" fill="#2B2D27" opacity=".75"/>
+      <rect x="40" y="61" width="24" height="4.5" rx="2.25" fill="#2B2D27" opacity=".45"/>
+      <path d="M40 80c6-7 11-7 14 0 3 6 7-5 12-5 4 0 6 4 10 2" fill="none" stroke="#8B3A42" stroke-width="5" stroke-linecap="round"/>
+    </svg>
+    <div>
+      <h1>PlainPDF</h1>
+      <p class="tag">Privacy Policy · 隐私政策</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <p class="updated">Last updated · 2026-12-07</p>
+    <p class="lead">PlainPDF is an offline PDF toolkit for iPhone, iPad, and Mac. Every document is processed strictly on your device — even in airplane mode.</p>
+
+    <h2>What we collect</h2>
+    <p><span class="big">Nothing.</span> PlainPDF does not require an account and does not collect, transmit, sell, or share any personal data, document contents, usage analytics, or crash telemetry. There are no third-party advertising or tracking SDKs in the app.</p>
+
+    <h2>On-device document processing</h2>
+    <p>All PDF editing, signing, form filling, true redaction, text extraction (Apple Vision OCR), merging, splitting, reordering, compression, and password encryption run 100% locally on your device. Your original files are never modified, and your documents never leave your device unless you explicitly choose to export or share them.</p>
+
+    <h2>Camera, photos, and file access</h2>
+    <p>PlainPDF requests only the system permissions needed for the actions you initiate:</p>
+    <p><strong>Camera:</strong> Used solely on-device to scan paper documents into PDFs via Apple VisionKit. Captured images never leave your device.</p>
+    <p><strong>Photos:</strong> Used only when you choose photos to merge or insert into a PDF, or when you save exported PDF page images to your Photos library.</p>
+    <p><strong>Files:</strong> Used only to open PDFs or images you explicitly select, drag in, or open from another app, and to export copies when you request it.</p>
+
+    <h2>Local storage</h2>
+    <p>Working copies in My Files, saved vector signatures, quick-fill details, and app preferences (such as appearance, language, default paper size, and local tip counter) are stored exclusively inside PlainPDF’s on-device app sandbox. You can delete individual files, signatures, or your entire local shelf at any time, and uninstalling the app removes all sandbox data.</p>
+
+    <h2>Optional Tip Jar &amp; network access</h2>
+    <p>PlainPDF never connects to a developer server. All features are free forever. If you choose to leave an optional one-time tip in the Tip Jar, Apple’s App Store (StoreKit) loads localized prices and processes the payment directly. PlainPDF never sees or stores your Apple ID or payment details. Apple also handles optional App Store ratings and reviews.</p>
+
+    <h2>Children’s privacy</h2>
+    <p>PlainPDF does not collect personal information from anyone, including children.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>If this Privacy Policy is updated, the revised version will be posted at this URL with a new “Last updated” date.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about privacy or PlainPDF: <a href="mailto:wanglingbo0227@126.com">wanglingbo0227@126.com</a></p>
+  </div>
+
+  <div class="links">
+    <a href="https://wlb0806.github.io/someInfo/plainpdfSupport.html">Support &amp; FAQ</a>
+    <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple Standard EULA</a>
+  </div>
+
+  <footer>© 2026 Wang Lingbo · PlainPDF</footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PlainPDF — Support</title>
+<meta name="description" content="Support and frequently asked questions for PlainPDF, an offline PDF editor for iPhone, iPad, and Mac.">
+<style>
+  :root{
+    --bg:#F7F5F0; --panel:#FFFFFF; --ink:#2B2D27; --muted:#6D7066; --line:rgba(43,45,39,.12);
+    --wine:#8B3A42; --sage:#5B6B4F;
+    --font:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+    --mono:"SF Mono",ui-monospace,Menlo,monospace;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{ --bg:#20231F; --panel:#282C26; --ink:#ECEAE2; --muted:#9FA296;
+      --line:rgba(236,234,226,.12); --wine:#D47A82; --sage:#9FB48E; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;font-family:var(--font);color:var(--ink);line-height:1.72;
+    background:
+      radial-gradient(70% 50% at 88% -8%, rgba(139,58,66,.08), transparent 60%),
+      radial-gradient(60% 45% at 0% 108%, rgba(91,107,79,.09), transparent 60%),
+      var(--bg);
+    padding:clamp(28px,6vw,72px) 20px 80px}
+  .wrap{max-width:720px;margin:0 auto}
+  .brand{display:flex;align-items:center;gap:14px}
+  .logo{width:52px;height:52px;flex:none;border-radius:13px;box-shadow:0 6px 18px rgba(0,0,0,.08)}
+  h1{font-size:clamp(26px,5vw,36px);font-weight:700;letter-spacing:-.02em;margin:0}
+  .tag{color:var(--muted);font-size:15px;margin:2px 0 0}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:18px;
+    padding:clamp(22px,4vw,40px);margin-top:26px}
+  .contact{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}
+  .contact .k{font-family:var(--mono);font-size:12px;letter-spacing:.04em;
+    text-transform:uppercase;color:var(--muted)}
+  .contact a{font-size:17px;font-weight:600}
+  .note{color:var(--muted);font-size:14px;margin:10px 0 0}
+  h2{font-size:15px;font-weight:600;margin:26px 0 4px;padding-top:20px;
+    border-top:1px solid var(--line)}
+  h2:first-of-type{border-top:none;padding-top:6px;margin-top:10px}
+  p{margin:6px 0}
+  .big{font-weight:700;color:var(--wine)}
+  a{color:var(--wine);text-decoration:none;border-bottom:1px solid transparent;word-break:break-word}
+  a:hover{border-bottom-color:currentColor}
+  .links{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+  .links a{font-size:13.5px;font-weight:600;padding:8px 15px;border-radius:999px;
+    border:1px solid var(--line);color:var(--muted)}
+  .links a:hover{border-color:var(--wine);color:var(--wine)}
+  footer{margin-top:34px;color:var(--muted);font-size:13px;text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand">
+    <svg class="logo" viewBox="0 0 120 120" role="img" aria-label="PlainPDF">
+      <rect width="120" height="120" rx="26" fill="#2B2D27"/>
+      <path d="M34 26h36l16 16v52a6 6 0 0 1-6 6H34a6 6 0 0 1-6-6V32a6 6 0 0 1 6-6z" fill="#F7F5F0"/>
+      <path d="M70 26v14a2 2 0 0 0 2 2h14z" fill="#D9D6CC"/>
+      <rect x="40" y="50" width="34" height="4.5" rx="2.25" fill="#2B2D27" opacity=".75"/>
+      <rect x="40" y="61" width="24" height="4.5" rx="2.25" fill="#2B2D27" opacity=".45"/>
+      <path d="M40 80c6-7 11-7 14 0 3 6 7-5 12-5 4 0 6 4 10 2" fill="none" stroke="#8B3A42" stroke-width="5" stroke-linecap="round"/>
+    </svg>
+    <div>
+      <h1>PlainPDF</h1>
+      <p class="tag">Support · 帮助与支持</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="contact">
+      <span class="k">Email</span>
+      <a href="mailto:wanglingbo0227@126.com">wanglingbo0227@126.com</a>
+    </div>
+    <p class="note">Questions, bug reports, and feature ideas are always welcome. Please include your device (iPhone, iPad, or Mac) and OS version so we can help quickly.</p>
+  </div>
+
+  <div class="card">
+    <h2>Does PlainPDF upload my PDFs to any server?</h2>
+    <p><span class="big">Never.</span> Every feature — including text &amp; image editing, signing, true redaction, OCR, merging, splitting, compression, and encryption — runs 100% locally on your device. See the <a href="https://wlb0806.github.io/someInfo/plainpdfPrivacy.html">Privacy Policy</a>.</p>
+
+    <h2>Does PlainPDF overwrite my original PDF?</h2>
+    <p><span class="big">No.</span> PlainPDF always works on a local working copy in its sandbox so your original file in Files or Finder stays untouched.</p>
+
+    <h2>How does True Redact work?</h2>
+    <p>Unlike simple black overlay boxes that still allow copying hidden text, PlainPDF rasterizes redacted pages at high resolution and burns opaque black blocks directly into the image layer, then verifies zero extractable text remains on redacted pages.</p>
+
+    <h2>Can I open PDFs or images from other apps?</h2>
+    <p>Yes. On iPhone and iPad, tap Share → Open in PlainPDF from Files, Mail, Safari, or messaging apps. On Mac, right-click any PDF or image in Finder → Open With → PlainPDF, or drag it directly onto the PlainPDF window.</p>
+
+    <h2>Is PlainPDF really free?</h2>
+    <p>Yes. All features are free with no subscriptions or ads. If PlainPDF saves you time, you can leave an optional one-time tip in Settings → Tip Jar via the App Store.</p>
+  </div>
+
+  <div class="links">
+    <a href="https://wlb0806.github.io/someInfo/plainpdfPrivacy.html">Privacy Policy</a>
+    <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple Standard EULA</a>
+  </div>
+
+  <footer>© 2026 Wang Lingbo · PlainPDF</footer>
+</div>
+</body>
+</html>
