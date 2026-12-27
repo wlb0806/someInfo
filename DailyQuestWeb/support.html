@@ -7,11 +7,11 @@
   <meta name="description" content="Daily Quest Help and Support">
   <title>Help and Support | Daily Quest</title>
   <style>
-    :root { color-scheme:light dark; --card:#fff; --text:#252333; --muted:#6d687a; --brand:#7057d9; --line:#e8e3f3; --soft:#f0ecff; }
+    :root { color-scheme:light dark; --card:#fffef9; --text:#243e35; --muted:#5c7063; --brand:#345e43; --line:#d8dfd0; --soft:#e3ebd1; }
     * { box-sizing:border-box; }
-    body { margin:0; background:linear-gradient(145deg,#f7f5ff 0%,#fff9f2 100%); color:var(--text); font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif; }
+    body { margin:0; background:linear-gradient(145deg,#edf3e6 0%,#f8f8f0 100%); color:var(--text); font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif; }
     main { width:min(820px,calc(100% - 32px)); margin:48px auto; }
-    article { background:var(--card); border:1px solid var(--line); border-radius:24px; padding:clamp(24px,5vw,56px); box-shadow:0 18px 60px rgba(52,39,92,.08); }
+    article { background:var(--card); border:1px solid var(--line); border-radius:24px; padding:clamp(24px,5vw,56px); box-shadow:0 18px 60px rgba(36,62,53,.08); }
     .eyebrow { color:var(--brand); font-weight:700; letter-spacing:.08em; text-transform:uppercase; }
     h1 { margin:.2em 0 0; font-size:clamp(2rem,6vw,3.2rem); line-height:1.15; }
     h2 { margin:2.2em 0 .7em; font-size:1.4rem; }
@@ -24,8 +24,8 @@
     nav { display:flex; gap:16px; flex-wrap:wrap; margin-top:30px; }
     a { color:var(--brand); text-underline-offset:3px; }
     footer { padding:24px 4px; text-align:center; color:var(--muted); font-size:.9rem; }
-    .en { border-top:1px solid var(--line); margin-top:42px; padding-top:8px; }
-    @media (prefers-color-scheme:dark) { :root { --card:#211e2a; --text:#f4f0ff; --muted:#c0b9cc; --brand:#b9a7ff; --line:#383143; --soft:#302942; } body { background:linear-gradient(145deg,#171420,#201b24); } }
+    .zh { border-top:1px solid var(--line); margin-top:42px; padding-top:8px; }
+    @media (prefers-color-scheme:dark) { :root { --card:#1b3129; --text:#f5efe0; --muted:#9fb5a8; --brand:#ebd296; --line:#2d4a3e; --soft:#233c32; } body { background:linear-gradient(145deg,#13221d,#1a2f27); } }
   </style>
 </head>
 <body>
@@ -37,13 +37,23 @@
       <a class="contact" href="mailto:wanglingbo0227@126.com?subject=Daily%20Quest%20Support">Email us: wanglingbo0227@126.com</a>
 
       <h2>Frequently Asked Questions</h2>
-      <section class="faq"><h3>Why am I not receiving reminders?</h3><p>Open Settings → Notifications → Daily Quest and make sure notifications are allowed. Also confirm that the task reminder is enabled and its time is correct. Reminders are local and do not require a network connection.</p></section>
-      <section class="faq"><h3>Where is my data stored?</h3><p>Your tasks, completion records, reminder settings, and progress stay on your device. No account is required, and this content is not uploaded to servers operated by us.</p></section>
-      <section class="faq"><h3>Can I recover data after deleting the app?</h3><p>Deleting the app may also delete its local data. Because we do not keep a server copy, we cannot restore it for you. Please make sure you no longer need your data before removing the app.</p></section>
+      <section class="faq"><h3>How do I back up or restore my data?</h3><p>Open Settings → Backup &amp; Restore → Export Local Backup (JSON) to save a copy of your tasks, check-in history, and Mochi World progress to Files or iCloud Drive. To restore on a new device or after reinstalling, choose Restore from Backup and select either Merge with Current Data or Replace All Current Data.</p></section>
+      <section class="faq"><h3>How do I switch between Field Light and Night Dark mode?</h3><p>Open Settings → Appearance and choose System, Field Light, or Night Dark. You can switch themes anytime without restarting the app.</p></section>
+      <section class="faq"><h3>Why am I not receiving reminders, or how do I stop late-night alerts?</h3><p>Open iOS Settings → Notifications → Daily Quest and make sure notifications (and Time-Sensitive Notifications if using Strong reminders) are allowed. Inside Daily Quest, open Settings → Notifications → Strong Reminders End At to set a quiet cutoff hour between 18:00 and 23:00. All reminders are scheduled locally on your device without a server.</p></section>
+      <section class="faq"><h3>Why isn't the Today Live Activity appearing?</h3><p>Make sure you have an unfinished habit or scheduled task for today, then open Daily Quest. In the app, check Settings → Today's Tasks Live Activity. You can also verify that Live Activities are allowed for Daily Quest in system Settings. The activity is created and updated on your device without a server.</p></section>
+      <section class="faq"><h3>Where is my data stored?</h3><p>Your tasks, completion records, reminder settings, and progress stay on your device. No account is required, and this content is not uploaded to servers operated by us. We recommend exporting a local JSON backup before switching devices or deleting the app.</p></section>
       <section class="faq"><h3>What should I include in a support request?</h3><p>Please describe the steps that caused the issue and include your app version, iOS/iPadOS version, and device model. Do not send task contents or other sensitive information.</p></section>
 
+      <section class="zh" lang="zh-Hans">
+        <h2>常见问题（简体中文）</h2>
+        <section class="faq"><h3>如何备份或恢复数据？</h3><p>打开「设置 → 数据备份与恢复 → 导出本地备份 (JSON)」，即可将全部习惯、目标与打卡记录保存到本地「文件」或 iCloud 云盘。换机或重装后，点击「从备份文件恢复」，按需选择「合并到现有数据」或「覆盖当前全部数据」。</p></section>
+        <section class="faq"><h3>如何切换田野浅色与星夜深色？</h3><p>在「设置 → 外观」中可随时切换「跟随系统」「田野浅色」与「星夜深色」。</p></section>
+        <section class="faq"><h3>如何设置夜间免打扰或排查提醒未收到？</h3><p>请确认系统「设置 → 通知 → 每日任务」已开启通知权限（使用强提醒时建议同时允许「时效性通知」）。在应用内「设置 → 通知 → 强提醒结束时间」可选择 18:00 至 23:00 之间的晚间静默时间。</p></section>
+        <section class="faq"><h3>数据保存在哪里？</h3><p>所有任务、打卡与米团世界进度均只保存在你的设备上，无需注册账号，也不会上传至开发者服务器。建议换机或卸载前导出一份本地 JSON 备份。</p></section>
+      </section>
+
       <nav aria-label="Page navigation">
-        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="privacy-policy.html">Privacy Policy / 隐私政策</a>
       </nav>
     </article>
     <footer>© 2026 Daily Quest</footer>
